@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namyoon Kim · Robot Learning &amp; Manipulation</title>
+<meta name="description" content="Namyoon Kim is an M.S. student at Korea University and PIER Lab, KIST, working on visuomotor policies for robot manipulation.">
+<link rel="canonical" href="https://kimnamyoon9.github.io/">
+<meta property="og:title" content="Namyoon Kim · Robot Learning &amp; Manipulation">
+<meta property="og:description" content="M.S. student at Korea University and PIER Lab, KIST. Visuomotor policies for robot manipulation: papers, robot demos and experience.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://kimnamyoon9.github.io/">
+<meta property="og:image" content="https://kimnamyoon9.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="assets/fonts/main-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<nav class="bar" aria-label="Sections">
+  <a class="home" href="#top"><img src="favicon.svg" width="38" height="38" alt="">Namyoon Kim</a>
+  <a href="#demos">Demos</a>
+  <a href="#publications">Publications</a>
+  <a href="#background">Background</a>
+</nav>
+
+<header class="hero">
+  <div class="intro">
+    <p class="eyebrow">Robot learning &amp; manipulation</p>
+    <h1>Namyoon Kim <span lang="ko">김남윤</span></h1>
+    <p class="role"><strong>M.S. Student</strong> · <a href="https://pier-lab.kr/">PIER Lab, KIST</a></p>
+    <p class="sub">Mechanical Engineering, Korea University <span>with Dr. Keunwoo Jang</span></p>
+    <p class="about">I work on visuomotor policies for robot manipulation. My recent papers ask whether a policy needs pretrained vision, and whether it can run on 4-bit integers.</p>
+    <div class="buttons">
+      <a class="solid" href="mailto:knykist@kist.re.kr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="4.500" width="19" height="15" rx="2.500"/><path d="m3.500 7 8.500 6.500L20.500 7"/></svg>Email</a>
+      <a href="https://scholar.google.com/citations?user=YLpfHp8AAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769 0 9.500 12 0l12 9.500-5.242 4.269C17.548 11.249 14.978 9.500 12 9.500c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a>
+      <a href="https://github.com/kimnamyoon9"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.630 0-12 5.373-12 12 0 5.303 3.438 9.800 8.205 11.385.6.113.82-.258.82-.577 0-.285-.010-1.040-.015-2.040-3.338.724-4.042-1.610-4.042-1.610C4.422 18.070 3.633 17.700 3.633 17.700c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.070 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.760-1.605-2.665-.300-5.466-1.332-5.466-5.930 0-1.310.465-2.380 1.235-3.220-.135-.303-.540-1.523.105-3.176 0 0 1.005-.322 3.300 1.230.960-.267 1.980-.399 3-.405 1.020.006 2.040.138 3 .405 2.280-1.552 3.285-1.230 3.285-1.230.645 1.653.240 2.873.120 3.176.765.840 1.230 1.910 1.230 3.220 0 4.610-2.805 5.625-5.475 5.920.420.360.810 1.096.810 2.220 0 1.606-.015 2.896-.015 3.286 0 .315.210.690.825.570C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+      <a href="https://www.youtube.com/channel/UCPVhdAHM0GUspyuCuxaXfJQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 4.500h14a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4Zm5 4v7l6-3.500-6-3.500Z"/></svg>Lab videos</a>
+    </div>
+  </div>
+  <img class="portrait" src="assets/namyoon_kim.jpg" width="570" height="600" alt="Namyoon Kim at a robotics conference, holding a sticker that reads “I work with robots”, next to a humanoid robot">
+</header>
+
+<main>
+<section id="demos" aria-labelledby="h-demos">
+  <h2 id="h-demos">Robot demos</h2>
+  <div class="cards">
+    <article class="card">
+      <a class="play" data-video="lQ_y--EV3I8" href="https://youtu.be/lQ_y--EV3I8" aria-label="Play video: IGRIS-C humanoid bimanual manipulation">
+        <span class="shot"><img src="https://i.ytimg.com/vi/lQ_y--EV3I8/maxresdefault.jpg" width="1280" height="720" alt="" onload="if(naturalWidth<200)src=src.replace('maxres','hq')" onerror="this.remove()"></span>
+        <h3>Bimanual manipulation on IGRIS-C</h3>
+      </a>
+      <p>The IGRIS-C humanoid manipulates objects with both hands, driven by an ACT imitation-learning policy.</p>
+      <p class="more"><a class="out" href="https://youtu.be/lQ_y--EV3I8">YouTube</a></p>
+    </article>
+    <article class="card">
+      <a class="play" data-video="7SihLREjGUU" href="https://youtu.be/7SihLREjGUU" aria-label="Play video: Franka FR3 opening a door and placing an object">
+        <span class="shot"><img src="https://i.ytimg.com/vi/7SihLREjGUU/maxresdefault.jpg" width="1280" height="720" alt="" onload="if(naturalWidth<200)src=src.replace('maxres','hq')" onerror="this.remove()"></span>
+        <h3>Door opening on a Franka FR3</h3>
+      </a>
+      <p>The arm opens a door and places an object in one long sequence, also with an ACT policy.</p>
+      <p class="more"><a class="out" href="https://youtu.be/7SihLREjGUU">YouTube</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- 논문 추가: 아래 <article class="pub"> 블록 하나를 통째로 복사해서 고치면 된다. id 와 aria-controls 는 겹치지 않게 짝을 맞춰 바꾼다.
+     영상은 data-video 와 href 두 곳의 유튜브 주소, 정지 그림은 assets 의 16:9 그림을 바꾼다. -->
+<section id="publications" aria-labelledby="h-pub">
+  <h2 id="h-pub">Publications</h2>
+
+  <article class="pub" id="kroc-2027">
+    <div class="venue"><span>KRoC 2027</span><a href="https://kros.org/"><img src="assets/kros.svg" width="162" height="60" alt="Korea Robotics Society"></a></div>
+    <div>
+      <h3><button type="button" class="title" aria-expanded="false" aria-controls="vid-kroc">Do Pretrained Visual Encoders Discriminate Robot Actions? A Filter-Based Visuomotor Policy</button></h3>
+      <p class="authors"><b>Namyoon Kim</b>, Wonseok Choi, Daekyum Kim, Keunwoo Jang</p>
+      <p class="conf">Korea Robotics Society Annual Conference, 2027</p>
+      <p class="gist">Replaces the pretrained image encoder with fixed filters that have no learnable parameters. The small policy stays competitive with pretrained encoders on five LIBERO suites and on a real robot.</p>
+      <div class="actions">
+        <button type="button" class="watch" aria-expanded="false" aria-controls="vid-kroc">Video</button>
+        <a class="out" href="https://kros.org/Admin/Conference/PopAbstractView.asp?nNO=6036&amp;CODE=CC20260604">Program</a>
+        <button type="button" aria-expanded="false" aria-controls="abs-kroc">Abstract</button>
+        <button type="button" aria-expanded="false" aria-controls="bib-kroc">BibTeX</button>
+      </div>
+      <div class="panel" id="vid-kroc"><div>
+        <div class="film"><a class="play" data-video="1UGTUN5sOFA" href="https://youtu.be/1UGTUN5sOFA" aria-label="Play video: Franka arm hanging the cup named in the instruction"><img src="assets/cup_hanging.jpg" width="1280" height="720" alt="" loading="lazy"></a></div>
+        <p class="note">A Franka arm picks up the cup named in the instruction and hangs it on a mug tree. <a class="out" href="https://youtu.be/1UGTUN5sOFA">YouTube</a></p>
+      </div></div>
+      <div class="panel" id="abs-kroc"><div><div class="sheet">
+        <p>Recent visuomotor policies, from small imitation-learning models to large vision-language-action models, mostly rely on visual encoders pretrained on large image or image-text datasets. However, whether such pretraining transfers to robot control has not been systematically verified. In this paper, we map robot actions into the latent space of frozen visual encoders to measure their action discriminability, and show that a small policy using only simple fixed filters achieves success rates competitive with pretrained encoders.</p>
+        <p>On LIBERO, fixed filters without learnable parameters achieved higher action discriminability than all three pretrained encoders: ResNet-50, Qwen2.5-VL, and DINOv2+SigLIP. Pretraining improved action discriminability over random initialization only for the ViT-based encoder and lowered it for ResNet-50.</p>
+        <p>Based on this observation, a policy using only these filters achieved success rates comparable to pretrained encoders across five LIBERO suites, with the highest success on the LIBERO-Long suite (92.1% vs. 87.2–89.7%). On a real robot, it matched or exceeded all compared policies under unseen-object and paraphrased-instruction conditions (50.0% and 73.3%).</p>
+      </div></div></div>
+      <div class="panel" id="bib-kroc"><div><div class="sheet">
+        <button type="button" class="copy">Copy</button>
+<pre>@inproceedings{kim2027visualencoders,
+  title     = {Do Pretrained Visual Encoders Discriminate Robot Actions? A Filter-Based Visuomotor Policy},
+  author    = {Kim, Namyoon and Choi, Wonseok and Kim, Daekyum and Jang, Keunwoo},
+  booktitle = {Korea Robotics Society Annual Conference (KRoC)},
+  year      = {2027}
+}</pre>
+      </div></div></div>
+    </div>
+  </article>
+
+  <article class="pub" id="corl-2026">
+    <div class="venue"><span>CoRL 2026</span><a href="https://2026.corl.org/"><img src="assets/corl-2026.webp" alt="CoRL 2026"></a></div>
+    <div>
+      <h3><button type="button" class="title" aria-expanded="false" aria-controls="vid-corl">AgileDP: Quantizing Diffusion Policy via Dynamic Scaling and Reweighted Distillation</button></h3>
+      <p class="authors">Jiyeon Joung, Seungseop Lee, <b>Namyoon Kim</b>, Jaeheung Park, Keunwoo Jang</p>
+      <p class="conf">Conference on Robot Learning, 2026</p>
+      <p class="gist">Runs a diffusion policy entirely on 4-bit weights and activations. Success rates stay close to full precision across seven tasks, inference is up to 9.6× faster, and the policies transfer to a real Franka Panda and Unitree G1.</p>
+      <div class="actions">
+        <button type="button" class="watch" aria-expanded="false" aria-controls="vid-corl">Video</button>
+        <a class="out" href="https://openreview.net/forum?id=Gr9nFtFTjn">Paper</a>
+        <a class="out" href="https://kist-pier.github.io/AgileDP/">Project page</a>
+        <button type="button" aria-expanded="false" aria-controls="bib-corl">BibTeX</button>
+      </div>
+      <div class="panel" id="vid-corl"><div>
+        <div class="film"><a class="play" data-video="Ne1Hq8tVIxE" href="https://youtu.be/Ne1Hq8tVIxE" aria-label="Play video: AgileDP overview"><img src="assets/agiledp.jpg" width="1280" height="720" alt="" loading="lazy"></a></div>
+        <p class="note">Gripper paths after plain post-training quantization (left) and with AgileDP (right). <a class="out" href="https://youtu.be/Ne1Hq8tVIxE">YouTube</a></p>
+      </div></div>
+      <div class="panel" id="bib-corl"><div><div class="sheet">
+        <button type="button" class="copy">Copy</button>
+<pre>@inproceedings{joung2026agiledp,
+  title     = {AgileDP: Quantizing Diffusion Policy via Dynamic Scaling and Reweighted Distillation},
+  author    = {Joung, Jiyeon and Lee, Seungseop and Kim, Namyoon and Park, Jaeheung and Jang, Keunwoo},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2026}
+}</pre>
+      </div></div></div>
+    </div>
+  </article>
+</section>
+
+<section id="background" aria-labelledby="h-bg">
+  <h2 id="h-bg">Background</h2>
+  <div class="columns">
+    <div>
+      <h3>Research</h3>
+      <p class="place">PIER Lab, Center for Humanoid Research, KIST</p>
+      <dl class="dates">
+        <dt>Mar 2026 – present</dt><dd>M.S. student researcher, joint program with Korea University</dd>
+        <dt>Jan – Feb 2026</dt><dd>Research intern</dd>
+        <dt>Mar – Dec 2025</dt><dd>Undergraduate researcher. Franka imitation learning, and SDK and real-time control code for the Unitree G1.</dd>
+      </dl>
+      <h3>Education</h3>
+      <p class="place">Korea University, Seoul</p>
+      <dl class="dates">
+        <dt>Mar 2026 – present</dt><dd>M.S. in Mechanical Engineering</dd>
+        <dt>Mar 2020 – Feb 2026</dt><dd>B.S. in Mechanical Engineering</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Projects and training</h3>
+      <dl class="dates years">
+        <dt>2025</dt><dd><b>LG Aimers, 6th cohort</b>, LG AI Research. AI course and a hackathon on predicting pregnancy success from real fertility-treatment data.</dd>
+        <dt>2025</dt><dd><b>Solar-tracking robot challenge</b>, Korea Association of Robot Industry. Built a tracker with OpenCV and proportional control.</dd>
+        <dt>2024</dt><dd><b>KU Makerspace Social Issues Makeathon</b>, Excellence Award. Hardware and interface for a Raspberry Pi arcade machine that older adults can use easily.</dd>
+        <dt>2024</dt><dd><b>DYK Joint Makeathon</b>. Mobile cooling tank for putting out electric-vehicle battery fires early, with heat-transfer analysis.</dd>
+        <dt>2024</dt><dd><b>Transistor design course</b>, Korea Semiconductor Industry Association. Device physics, basic circuits and simulation.</dd>
+      </dl>
+    </div>
+  </div>
+  <dl class="tools">
+    <div><dt>Robots</dt><dd>Franka Emika Panda, Unitree G1, teleoperation</dd></div>
+    <div><dt>Learning</dt><dd>PyTorch, ACT, Diffusion Policy, CVAE, scikit-learn, OpenCV</dd></div>
+    <div><dt>Software</dt><dd>Python, C++, C, MATLAB, ROS (Noetic, Humble), Gazebo</dd></div>
+    <div><dt>Hardware</dt><dd>SolidWorks, Fusion 360, Arduino, Raspberry Pi</dd></div>
+  </dl>
+</section>
+</main>
+
+<a class="back" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
+
+<footer>
+  <span>Namyoon Kim</span>
+  <a href="mailto:knykist@kist.re.kr">knykist@kist.re.kr</a>
+</footer>
+
+<dialog id="player" aria-label="Video player">
+  <div><a class="out" href="https://www.youtube.com/">Watch on YouTube</a><button type="button">Close</button></div>
+</dialog>
+</body>
+</html>
